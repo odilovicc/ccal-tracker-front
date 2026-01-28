@@ -1,0 +1,8 @@
+{
+  "appId": "com.ccaltracker.app",
+  "appName": "Genz Calorie Tracker",
+  "webDir": ".output/public",
+  "server": {
+    "androidScheme": "https"
+  }
+}

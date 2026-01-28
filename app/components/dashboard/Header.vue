@@ -1,0 +1,33 @@
+<template>
+    <div class="p-3 bg-white flex gap-x-1 justify-between rounded-b-xl">
+        <UiCalendarDate
+            week-day-name="Пн."
+            :date="1"
+            :is-active-day="true"
+        />
+        <UiCalendarDate
+            week-day-name="Вт."
+            :date="2"
+        />
+        <UiCalendarDate
+            week-day-name="Ср."
+            :date="3"
+        />
+        <UiCalendarDate
+            week-day-name="Чт."
+            :date="4"
+        />
+        <UiCalendarDate
+            week-day-name="Пн."
+            :date="5"
+        />
+        <UiCalendarDate
+            week-day-name="Cб."
+            :date="6"
+        />
+        <UiCalendarDate
+            week-day-name="Вс."
+            :date="7"
+        />
+    </div>
+</template>

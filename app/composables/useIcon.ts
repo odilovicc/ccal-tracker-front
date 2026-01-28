@@ -1,0 +1,1 @@
+export const useIcon = (icon: string) => {return `mdi:${icon}`}
